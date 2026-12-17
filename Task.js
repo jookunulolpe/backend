@@ -19,4 +19,3 @@ const Task = mongoose.model('Task', taskSchema);
 
 // 3. ส่งออกไปให้ไฟล์อื่นใช้งาน
 module.exports = Task;
-let test = 7 ;
